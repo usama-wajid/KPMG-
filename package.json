@@ -1,0 +1,92 @@
+{
+  "name": "kpmg",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@azure/msal-browser": "^4.23.0",
+    "@azure/msal-react": "^3.0.19",
+    "@craco/craco": "^7.1.0",
+    "@ethereum-attestation-service/eas-sdk": "^2.6.0",
+    "@magic-ext/oauth": "^22.5.0",
+    "@rematch/core": "^2.2.0",
+    "@rematch/immer": "^2.1.3",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "@tiptap/extension-color": "^2.6.6",
+    "@tiptap/extension-highlight": "^2.6.6",
+    "@tiptap/extension-history": "^2.6.5",
+    "@tiptap/extension-paragraph": "^2.6.5",
+    "@tiptap/extension-placeholder": "^2.6.5",
+    "@tiptap/extension-text": "^2.6.5",
+    "@tiptap/extension-text-align": "^2.6.5",
+    "@tiptap/extension-text-style": "^2.6.6",
+    "@tiptap/extension-underline": "^2.6.5",
+    "@tiptap/pm": "^2.6.5",
+    "@tiptap/react": "^2.6.5",
+    "@tiptap/starter-kit": "^2.6.5",
+    "@types/jest": "^27.5.2",
+    "@types/node": "^16.18.105",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@uiw/react-color": "^2.3.0",
+    "@worldcoin/idkit": "^4.1.8",
+    "@worldcoin/idkit-core": "^4.1.8",
+    "axios": "^1.7.5",
+    "class-variance-authority": "^0.7.0",
+    "crypto": "^1.0.1",
+    "crypto-browserify": "^3.12.0",
+    "crypto-js": "^4.2.0",
+    "dayjs": "^1.11.13",
+    "ethers": "^6.13.2",
+    "formik": "^2.4.6",
+    "html2pdf.js": "^0.10.2",
+    "immer": "^9.0.14",
+    "jspdf": "^2.5.2",
+    "magic-sdk": "^28.5.0",
+    "node-polyfill-webpack-plugin": "^4.0.0",
+    "react": "^18.3.1",
+    "react-click-away-listener": "^2.2.3",
+    "react-doc-viewer": "^0.1.14",
+    "react-dom": "^18.3.1",
+    "react-dropzone": "^14.2.3",
+    "react-otp-input": "^3.1.1",
+    "react-pdf": "^9.1.0",
+    "react-redux": "^9.1.2",
+    "react-router-dom": "^6.26.0",
+    "react-scripts": "5.0.1",
+    "react-spinners": "^0.14.1",
+    "redux": "^5.0.1",
+    "tailwind-merge": "^2.5.0",
+    "typescript": "^4.9.5",
+    "web-vitals": "^2.1.4",
+    "yup": "^1.4.0"
+  },
+  "scripts": {
+    "start": "craco start",
+    "build": "craco build",
+    "test": "craco test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.9"
+  }
+}
