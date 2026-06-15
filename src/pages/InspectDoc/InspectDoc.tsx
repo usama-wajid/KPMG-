@@ -59,6 +59,7 @@ const InspectDoc = () => {
     if (!attestation && id) {
       handleGetAttestation();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attestation, id]);
 
   return (

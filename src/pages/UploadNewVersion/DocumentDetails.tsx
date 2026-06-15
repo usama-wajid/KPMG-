@@ -20,7 +20,6 @@ import DocPreview from "../../components/DocPreview/DocPreview";
 
 import ASSETS from "../../assets";
 import {
-  shortenAddress,
   splitHashIntoLines,
   stringToHex,
   ensureValidBytesLike,
@@ -36,7 +35,6 @@ import {
   easUId,
   magicRPC,
   privateKey as pKey,
-  adminPublicKey,
 } from "../../app.config";
 import { createOffChainAttestation } from "../../services/OffChainAttestationService";
 import { stringifyWithBigInt } from "../../utils/serializeBigInt";

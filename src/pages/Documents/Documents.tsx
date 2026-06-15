@@ -37,7 +37,7 @@ const Documents = () => {
 
   const dispatch = useDispatch<Dispatch>();
 
-  const { allAttesations, myAttestations, searchedAttestation, activeTab, searchLoading } =
+  const { allAttesations, myAttestations, activeTab, searchLoading } =
     useSelector((state: RootState) => state.attesation);
 
   const [active, setActive] = useState<ITEMS>(activeTab);

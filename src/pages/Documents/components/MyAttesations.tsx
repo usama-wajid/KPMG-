@@ -2,12 +2,7 @@ import React, { FC, useEffect } from "react";
 
 import { useSelector, useDispatch } from "react-redux";
 import { RootState, Dispatch } from "../../../store";
-import { useNavigate } from "react-router-dom";
-
 import Typography from "../../../components/Typography/Typography";
-import Button from "../../../components/Button/Button";
-import WhatIsAttesation from "../../../components/WhatIsAttesation/WhatIsAttesation";
-import ASSETS from "../../../assets";
 import Attestation from "./Attestation";
 import { IAttessation } from "../../../types/interfaces";
 import { ClipLoader } from "react-spinners";
@@ -16,16 +11,12 @@ interface IProps {
   filteredAttestations?: IAttessation[];
 }
 const MyAttesations: FC<IProps> = ({searchLoading, filteredAttestations}) => {
-  const navigate = useNavigate();
   const dispatch = useDispatch<Dispatch>();
 
   const { myAttestations, loading } = useSelector(
     (state: RootState) => state.attesation
   );
 
-  const handleAddNewAttestation = () => {
-    navigate("/add-document");
-  };
   useEffect(() => {
     dispatch.attesation.handleGetMyAttestations();
     // eslint-disable-next-line

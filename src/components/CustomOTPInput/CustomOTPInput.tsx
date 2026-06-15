@@ -22,7 +22,7 @@ const CustomOTPInput: React.FC<CustomOTPInputProps> = ({
   error = false,
   disabled = false,
 }) => {
-  const [activeInput, setActiveInput] = useState(0);
+  const [, setActiveInput] = useState(0);
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
 
   // Initialize refs array

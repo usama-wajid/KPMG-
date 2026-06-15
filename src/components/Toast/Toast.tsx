@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import { twMerge } from 'tailwind-merge';
 import Typography from '../Typography/Typography';
-import ASSETS from '../../assets';
 
 export interface ToastProps {
   message: string;

@@ -1,4 +1,4 @@
-import { EAS, SchemaEncoder, createOffchainURL } from '@ethereum-attestation-service/eas-sdk';
+import { EAS, createOffchainURL } from '@ethereum-attestation-service/eas-sdk';
 import { ethers } from 'ethers';
 import { easContractAddress, easUId, easAttestationURL, adminPublicKey } from '../app.config';
 

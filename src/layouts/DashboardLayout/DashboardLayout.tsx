@@ -41,6 +41,7 @@ const DashboardLayout = () => {
     if (!user || (!user.firstName && !user.lastName)) {
       fetchUserData();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [dispatch.auth]); // Remove 'user' from dependencies to prevent infinite loops
 
   // Fetch user data whenever profile modal opens

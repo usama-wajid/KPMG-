@@ -38,7 +38,6 @@ import {
   easUId,
   magicRPC,
   privateKey as pKey,
-  adminPublicKey,
 } from '../../app.config';
 import { addNewAttestaion } from '../../http';
 import { createOffChainAttestation } from '../../services/OffChainAttestationService';
@@ -321,10 +320,12 @@ const AddDocument = () => {
       return () => clearInterval(interval);
     }
     setUploadProgress(0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [doc]);
 
   useEffect(() => {
     formik.resetForm();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active]);
 
   const truncateName = (name: string, maxLength: number) => {

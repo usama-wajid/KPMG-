@@ -5,7 +5,7 @@ import ASSETS from '../../assets';
 import FilePicker from '../../components/FilePicker/FilePicker';
 import { IAttessation, IStepperConfig } from '../../types/interfaces';
 import Stepper from '../../components/Stepper/Stepper';
-import { sleep, splitHashIntoLines, MAX_DOCUMENT_FILE_SIZE_BYTES } from '../../utils';
+import { sleep, MAX_DOCUMENT_FILE_SIZE_BYTES } from '../../utils';
 import { useToast } from '../../contexts/ToastContext';
 import { twMerge } from 'tailwind-merge';
 import DocIcon from '../../assets/DocIcon';

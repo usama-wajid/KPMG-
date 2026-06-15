@@ -47,7 +47,7 @@ const Profile: FC<IProps> = ({ open, setOpen }) => {
   console.log(user, "user hereerere");
   const [loading, setLoading] = useState(false);
   const [verificationMethodOpen, setVerificationMethodOpen] = useState(false);
-  const [showVerificationSuccess, setShowVerificationSuccess] = useState(false);
+  const [, setShowVerificationSuccess] = useState(false);
 
   const formik = useFormik({
     initialValues: {

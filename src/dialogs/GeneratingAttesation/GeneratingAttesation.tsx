@@ -118,6 +118,7 @@ const GeneratingAttesation: FC<IProps> = ({
     setTitle('Generating Attestation');
     setDescription(flow === 'text' ? 'Adding details…' : 'Document hashing……');
     handleGenerateAttesation();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [flow]);
 
   useEffect(() => {
@@ -133,6 +134,7 @@ const GeneratingAttesation: FC<IProps> = ({
         return newConfig;
       });
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finalized, active]);
 
   return (

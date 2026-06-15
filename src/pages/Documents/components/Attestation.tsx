@@ -14,7 +14,6 @@ import ASSETS from '../../../assets';
 import Chip from '../../../components/Chip/Chip';
 import Button from '../../../components/Button/Button';
 import CopyTextIcon from '../../../components/CopyTextIcon/CopyTextIcon';
-import { hexToString } from '../../../utils';
 
 dayjs.extend(relativeTime);
 dayjs.extend(utc);

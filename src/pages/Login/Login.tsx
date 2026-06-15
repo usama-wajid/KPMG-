@@ -7,7 +7,6 @@ import { object, string } from 'yup';
 import { useFormik } from 'formik';
 import Typography from '../../components/Typography/Typography';
 import TextField from '../../components/TextField/TextField';
-import Button from '../../components/Button/Button';
 import { ClipLoader } from 'react-spinners';
 import { emailVerification, azureVerification } from '../../http';
 import ASSETS from '../../assets';

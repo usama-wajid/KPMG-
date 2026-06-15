@@ -67,6 +67,7 @@ const DateSelector: React.FC<DateSelectorProps> = ({
         setIsLates(false);
       }
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedDate, latestUID]);
 
   useEffect(() => {
@@ -76,6 +77,7 @@ const DateSelector: React.FC<DateSelectorProps> = ({
       setSelectedDate(attestations[0].UID);
       dispatch.attesation.setSelectedAttestation(attestations[0]);
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attestations]);
 
   return (
